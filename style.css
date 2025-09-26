@@ -1,0 +1,261 @@
+body,*{
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root{
+    --mc:#5b32b4;
+    --sc:#fb3976;
+    --wc:#fff;
+    --btn-radius:25px 25px 25px 0;
+    --margin-section:80px;
+}
+
+a{
+  text-decoration: none;
+}
+/* start style header */
+ul{
+  list-style-type: none;
+}
+
+.container{
+max-width: 1400px;
+margin: 0 auto;
+}
+
+.d-flex{
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+ }
+
+header{
+  background-image: url('bg.jpeg.jpeg');
+  height: 100vh;
+  padding-block: 40px;
+}
+
+header ul li{
+  display: inline-block;
+  margin: 0 10px;
+}
+
+header ul li a{
+  color: var(--wc);
+  font-size: 12px;
+  border: none ;
+  padding: 5px;
+}
+
+.btn {
+ border: 2px solid #fff;
+  display: inline-block;
+
+  color: #fff;
+  padding: 10px 20px;
+  border-radius:var(--btn-radius);
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #fb3976;
+}
+
+.header ul li:last-child a{
+  padding: 10px 30px;
+  border: 2px solid white !important;
+  border-radius: 25px 25px 25px 0 !important;
+}
+
+.header ul li:last-child a:hover{ 
+  background-color: var(--sc) !important;
+  border-color: transparent !important;
+ }
+
+header h2 a{
+  color: var(--wc);
+  font-size: 40px;
+  font-weight: 700px;
+}
+
+header .header_title{
+  padding: 80px 0;
+}
+
+header .header_title h1{
+  color: var(--wc);
+  font-size: 70px;
+  font-weight: bold;
+  margin-block:25px ;
+}
+
+header .header_title p{
+  color: var(--wc);
+  font-size: 20px;
+  margin-bottom: 50px;
+}
+
+header .header_title form input[type='text']{
+padding: 10px 5px;
+background-color: #9572e8;
+border-radius: 40px;
+border-color: transparent;
+max-width: 250px;
+border: none;
+outline: none;
+}
+
+header .header_title form input[type='text']::placeholder{
+  color: var(--wc);
+  font-size: 15px;
+  padding-inline-start:15px ;
+ 
+}
+
+header .header_title form button{
+  padding: 12px 20px;
+  background-color:var(--sc);
+  border-radius: var(--btn-radius);
+  color: var(--wc);
+  border-color: transparent;
+  cursor: pointer;
+  font-size: 15px;
+  margin-inline-start:20px ;
+}
+header .header_title form button:hover{
+  transform: translateY(-3px);
+   
+}
+/* end style header */
+/* start style about */
+#about{
+  margin-top: 80px;
+  font-size: 40px;
+}
+
+section#about h2.about_heading,#Team h2 {
+color: var(--mc);
+margin: auto;
+width: fit-content;
+font-weight: 500;
+position: relative;
+}
+
+section#about h2.about_heading::after, #Team h2::after{
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  width: 100px;
+  transform: translateX(-50px);
+  height: 3px;
+  background-color: var(--sc);
+}
+
+section#about .parent{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  margin-block-start: 100px;
+  column-gap: 30px;
+}
+
+section#about .parent .about_item{
+  border: 1px solid #ddd;
+  text-align: center;
+  padding: 38px;
+  border-radius: 30px;
+}
+
+section#about .parent .about_item h3{
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--mc);
+  padding-block:20px ;
+
+}
+
+section#about .parent .about_item p{
+  color: #666;
+  line-height: 1.8;
+  text-align: justify;
+  font-size: 20px;
+}
+/* end style about */
+/* start style team */
+#Team {
+  padding: 70px 0;
+}
+
+#Team .Team_container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 جنب بعض */
+  grid-gap: 20px;
+}
+
+#Team .Team_container .Team_item_img {
+  height: 150px;
+  background-image: url('team3.jpeg.jfif');
+  background-size: cover;
+  background-position: center;
+  border-radius: 25px 25px 15px 0;
+  margin-top: 100px;
+}
+
+#Team .Team_container .Team_item h4 {
+  color: var(--mc);
+  margin: 20px 0 10px 0;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+#Team .Team_container .Team_item span {
+  color: var(--sc);
+  font-size: 20px;
+}
+/* end style Team */
+/* start style join */
+#join {
+  margin-top: var(--margin-section);
+  background-image: linear-gradient(to left, #7873ed, var(--mc));
+  padding-block: 50px;
+}
+
+#join .parentd-flex h2 {
+  color: var(--wc);
+  font-size: 35px;
+  font-weight: 600;
+  margin-block-end: 15px;
+}
+
+#join .parentd-flex p {
+  color: #f7f7f7;
+  font-size: 20px;
+}
+
+#join .parentd-flex button {
+  background: var(--wc);
+  color: var(--sc);
+  border: none;
+  padding: 12px 25px;
+  border-radius: var(--btn-radius);
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#join .parentd-flex button:hover {
+  background: var(--sc);
+  color: var(--wc);
+  transform: translateY(-3px);
+}
+
+.parentd-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* end style join */
